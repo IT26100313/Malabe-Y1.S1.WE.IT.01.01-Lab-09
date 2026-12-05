@@ -1,4 +1,3 @@
-
 import java.util.Scanner;
 
 public class IT26100313Lab9Q1 {
